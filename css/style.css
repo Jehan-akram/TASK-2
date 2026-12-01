@@ -1,0 +1,22 @@
+body { 
+  background-color: #f4f6f9; 
+  font-family: Tahoma, Arial, sans-serif; 
+}
+.error-box { 
+  color: #b00020; 
+  background: #fdecea; 
+  border: 1px solid #f5c2c7; 
+  border-radius: 6px; 
+  padding: 10px; 
+  font-weight: bold; 
+}
+.error-box:empty { 
+  display: none; 
+}
+#studentsBox .student-item { 
+  padding: 6px 0; 
+  border-bottom: 1px solid #e3e3e3; 
+}
+#reportBox { 
+  line-height: 2; 
+}
